@@ -1,0 +1,9 @@
+{
+    "apiUrlAuth": "https://inicio.tst.ssutarija.salud.bo",
+    "apiUrl": "http://localhost:32770",
+    "isDebug": true,
+    "features": {
+      "featureA": true,
+      "featureB": false
+    }
+}
